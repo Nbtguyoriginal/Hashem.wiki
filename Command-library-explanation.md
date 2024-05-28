@@ -89,4 +89,4 @@
 - **Combining Commands:** You can mix and match the commands to fit your needs. The order of the commands doesn't matter.
 - **Omission Logic:** By default, all sections are included unless specifically omitted using the `--omit` command.
 
-So there you go, Morty. Now you have a flexible, command-driven script that lets you customize what information you want to see. Get out there and start hashing!
+
